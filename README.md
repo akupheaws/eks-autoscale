@@ -1,4 +1,4 @@
-# Project 3: Kubernetes Deployment and Autoscaling
+# Kubernetes Deployment and Autoscaling
 
 In this project, you will deploy a containerized application on
 Amazon EKS and configure Kubernetes autoscaling.
